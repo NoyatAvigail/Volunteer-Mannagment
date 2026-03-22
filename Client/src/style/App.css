@@ -1,0 +1,395 @@
+* {
+  font-weight: bold;
+}
+
+body {
+  background-image: url('../style/img/background.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 50vh;
+  overflow: auto;
+}
+
+body::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+#root {
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  height: 100%;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 16vh;
+  background-color: #5fa79b;
+  padding: 0 2vw;
+  z-index: 1000;
+}
+
+.logo {
+  height: 17vh;
+  margin-right: 1vw;
+  position: absolute;
+  right: 0;
+}
+
+.header ul {
+  display: flex;
+  list-style-type: none;
+  gap: 2vw;
+  padding: 0;
+  margin: 0;
+}
+
+.header ul a {
+  font-size: 1.5vw;
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: bold;
+  color: rgb(255, 255, 255);
+
+}
+
+.header ul a:hover {
+  color: #07223f;
+}
+
+.fullName {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1.5rem;
+  color: rgb(255, 255, 255);
+}
+
+.header .left {
+  display: flex;
+  gap: 2vw;
+  align-items: center;
+}
+
+.header .right {
+  position: absolute;
+  right: 10vw;
+}
+
+.container {
+  margin-top: 13vh;
+}
+
+.addBtn {
+  color: #ffffff;
+  background: #5fa79b;
+  margin-left: 1vw;
+}
+
+.addBtn:hover {
+  border: none;
+  font-weight: bolder;
+}
+
+.control {
+  position: fixed;
+  right: 0;
+  left: 0;
+  top: 16vh;
+  margin-bottom: 6vw;
+  background-color: #ffffff;
+  border-bottom: 1px solid #ddd;
+  padding: 10px 15px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  z-index: 1000;
+}
+
+.control button,
+.control select,
+.control input {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  color: #615f5f;
+  border-radius: 4px;
+  background-color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin: 0.2vw;
+}
+
+.control button:hover,
+.control select:hover,
+.control input:hover {
+  background-color: #f0f0f0;
+  color: #615f5f;
+  border-color: #aaa;
+}
+
+.control input {
+  flex: 1;
+  min-width: 150px;
+}
+
+input[type="date"] {
+  background-color: #5fa79b;
+  color: #fff;
+}
+
+
+.control select {
+  height: 38px;
+  line-height: 1.2;
+  padding: 8px 12px;
+  box-sizing: border-box;
+  background-color: #fff;
+}
+
+.info {
+  position: fixed;
+  top: 8vh;
+  left: 0vw;
+  width: 20vw;
+  background-color: #e0e0e0;
+  border-right: black solid 1px;
+  height: 92vh;
+  padding: 1vh 1vw 1vw 1vw;
+  text-align: start;
+}
+
+.info button:hover {
+  border: 1px solid black;
+}
+
+input {
+  flex: 1;
+  min-width: 150px;
+  padding: 8px 12px;
+  border: 1px solid #e4e2e2;
+  border-radius: 4px;
+  background-color: #e4e2e2;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin: 0.2vw;
+}
+
+.todo-checkbox {
+  flex: 1;
+  min-width: 30px;
+  padding: 8px 12px;
+  font-size: 14px;
+  margin: 0.2vw;
+}
+
+.info-title {
+  justify-content: center;
+  color: #5fa79b;
+  font-weight: bold;
+  position: relative;
+  text-align: start;
+  font-family: 'Kaushan Script', cursive;
+  z-index: 2;
+  margin-top: 15vh;
+  font-size: 1.75vw;
+}
+
+summary {
+  font-size: 1.5vw;
+  color: #ffffff;
+}
+
+.patientLink summary:hover {
+  color: #07223f;
+}
+
+.patientLink ul {
+  list-style: none;
+  padding: 0;
+}
+
+.patientLink ul a {
+  text-decoration: none;
+  font-size: 0.9vw; 
+  color: #ffffff;
+  display: block;
+  padding: 0.1vh 0;
+  transition: color 0.3s ease;
+}
+
+.patientLink ul a:hover {
+  color: #07223f;
+}
+
+.control-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  background-color: #ffffff;
+  padding: 2vh 2vw;
+  gap: 2vw;
+  border-bottom: 1px solid #ddd;
+  margin-top: 16vh;
+}
+
+.control-section {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: 1vh;
+}
+
+.control-section label {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  font-weight: bold;
+}
+
+.control-section input,
+.control-section select,
+.control-section button {
+  width: 100%;
+  height: 40px;
+  padding: 0 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  background-color: #fff;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.control-section button {
+  background-color: #5fa79b;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.control-section button:hover {
+  background-color: #4d9489;
+}
+
+@media screen and (max-width: 768px) {
+  #root {
+    padding: 1rem;
+  }
+
+  .header {
+    flex-direction: column;
+    height: auto;
+    padding: 1vh 2vw;
+    text-align: center;
+  }
+
+  .logo {
+    height: 12vh;
+    margin: 1vh auto;
+    position: static;
+  }
+
+  .header ul {
+    flex-direction: column;
+    gap: 2vh;
+    align-items: center;
+  }
+
+  .header ul a {
+    font-size: 1rem;
+  }
+
+  .fullName {
+    position: static;
+    transform: none;
+    font-size: 1.2rem;
+    margin-top: 1vh;
+  }
+
+  .header .right,
+  .header .left {
+    position: static;
+    flex-direction: column;
+    gap: 1vh;
+  }
+
+  .container {
+    margin-top: 20vh;
+    padding: 1rem;
+  }
+
+  .control {
+    flex-direction: column;
+    gap: 1vh;
+    padding: 1vh 2vw;
+    position: static;
+    margin-top: 2vh;
+  }
+
+  .control button,
+  .control select,
+  .control input {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .info {
+    position: static;
+    width: 100%;
+    height: auto;
+    border-right: none;
+    border-bottom: 1px solid black;
+    padding: 1vh;
+    text-align: center;
+  }
+
+  .info-title {
+    font-size: 1.2rem;
+    margin-top: 2vh;
+    text-align: center;
+  }
+
+  summary {
+    font-size: 1rem;
+  }
+
+  .patientLink ul a {
+    font-size: 0.9rem;
+  }
+
+  .control-grid {
+    display: block;
+    margin-top: 2vh;
+  }
+
+  .control-section {
+    margin-bottom: 2vh;
+  }
+
+  .control-section input,
+  .control-section select,
+  .control-section button {
+    height: 45px;
+    font-size: 1rem;
+  }
+
+  .addBtn {
+    margin: 1vh auto;
+    width: 90%;
+    font-size: 1rem;
+  }
+
+  .todo-checkbox {
+    width: auto;
+  }
+}

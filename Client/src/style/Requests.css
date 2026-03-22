@@ -1,0 +1,213 @@
+.post-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.post-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    padding: 10px;
+    background-color: #f9f9f9;
+    width: 55vw;
+}
+
+.post-item:hover {
+    background-color: #e0e0e0;
+}
+
+.post-details {
+    flex: 1;
+}
+
+.post-status {
+    margin: 0;
+    font-size: 14px;
+}
+
+.post-actions {
+    display: flex;
+    gap: 0.5vw;
+}
+
+.action-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.post-details button {
+    width: auto;
+    background-color: rgba(255, 255, 255, 0);
+    height: 6vh;
+    margin-right: 1vw;
+    margin-top: 1vh;
+}
+
+.post-details button:hover {
+    font-weight: bolder;
+    border: 0px;
+}
+
+.details {
+    position: fixed;
+    top: 8vh;
+    right: 0vw;
+    width: 20vw;
+    background-color: #e0e0e0;
+    border-left: black solid 1px;
+    height: 92vh;
+    padding: 12vh 1vw 1vw 1vw;
+    text-align: start;
+}
+
+.details button:hover {
+    border: 1px black solid;
+}
+
+.more-details-h2,
+.more-details-h3 {
+    justify-content: center;
+    color: #0097b2;
+    font-weight: bold;
+    position: relative;
+    text-align: start;
+    font-family: 'Kaushan Script', cursive;
+    z-index: 2;
+}
+
+.more-details-h2 {
+    margin-top: 9vh;
+    font-size: 1.75vw;
+}
+
+.more-details-h3 {
+    font-size: 1.25vw;
+}
+
+.requests {
+    margin-top: 20vh;
+}
+
+.requests-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-family: Arial, sans-serif;
+}
+
+.requests-table thead {
+    background-color: #5fa79b;
+    color: white;
+}
+
+.requests-table th,
+.requests-table td {
+    border: 1px solid #ccc;
+    padding: 0.5rem;
+    text-align: center;
+}
+
+.requests-table tbody tr {
+    background-color: #ffffff;
+}
+
+.requests-table td:last-child {
+    white-space: nowrap;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+@media (max-width: 768px) {
+    .post-item {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 90vw;
+        padding: 1rem;
+    }
+
+    .post-actions {
+        margin-top: 1rem;
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .post-details button {
+        margin-top: 1vh;
+        margin-right: 0;
+        width: 100%;
+    }
+
+    .details {
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 100vw;
+        height: 100vh;
+        padding: 2rem 1rem 1rem 1rem;
+        z-index: 1000;
+        overflow-y: auto;
+        border-left: none;
+        border-top: 2px solid black;
+    }
+
+    .more-details-h2 {
+        font-size: 5vw;
+        margin-top: 2vh;
+        text-align: center;
+    }
+
+    .more-details-h3 {
+        font-size: 4vw;
+        text-align: center;
+    }
+
+    .requests {
+        margin-top: 4vh;
+    }
+
+    .requests-table {
+        font-size: 0.85rem;
+        width: 100%;
+        overflow-x: auto;
+        display: block;
+    }
+
+    .requests-table thead {
+        display: none;
+    }
+
+    .requests-table tbody,
+    .requests-table tr,
+    .requests-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .requests-table tr {
+        margin-bottom: 1rem;
+        border-bottom: 1px solid #ccc;
+        padding: 0.5rem 0;
+    }
+
+    .requests-table td::before {
+        content: attr(data-label);
+        font-weight: bold;
+        display: inline-block;
+        width: 40%;
+        color: #5fa79b;
+    }
+
+    .requests-table td {
+        padding: 0.5rem 0;
+        text-align: right;
+    }
+}

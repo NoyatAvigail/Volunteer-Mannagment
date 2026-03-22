@@ -1,0 +1,264 @@
+.home-container {
+    max-width: 900px;
+    margin-top: 5vw;
+    padding: 30px 40px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #444;
+    line-height: 1.6;
+}
+
+.home-container h1,
+.home-container h2,
+.home-container h3 {
+    color: #ffbd59;
+    margin-bottom: 15px;
+    font-weight: 700;
+    text-align: left;
+}
+
+.home-container h1 {
+    color: #5fa79b;
+    font-size: 2.6rem;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+.home-container h2 {
+    font-size: 1.5vw;
+}
+
+.home-container p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    color: #333;
+    text-align: left;
+}
+
+.home-container strong {
+    color: #5fa79b;
+}
+
+.home-container .highlight {
+    color: #e06eb2;
+    font-weight: 600;
+}
+
+.home-container .slogan {
+    font-size: 1.4rem;
+    color: #ffbd59;
+    font-weight: 700;
+    margin-top: 40px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.home-container ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.home-container li {
+    padding-left: 1.2em;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.home-container li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #ffbd59;
+    font-weight: bold;
+}
+
+.stats-box {
+    display: flex;
+    justify-content: space-around;
+    background-color: #f9f9f9;
+    border: 2px solid #ffbd59;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 30px 0;
+    text-align: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.stat-item {
+    flex: 1;
+    min-width: 150px;
+}
+
+.stat-item h3 {
+    font-size: 1.5vw;
+    color: #5fa79b;
+    margin-bottom: 0.5vw;
+}
+
+.stat-item p {
+    font-size: 1.5vw;
+    color: #707070;
+}
+
+.stat-label {
+    font-weight: 700;
+    font-size: 1vw;
+    color: #5fa79b;
+}
+
+.stat-number {
+    font-size: 1vw;
+    color: #5fa79b;
+    user-select: none;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 5vh;
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f15a3c, #f15a3c);
+    width: 0%;
+    border-radius: 12px 0 0 12px;
+    transition: width 0.2s ease-out;
+}
+
+.stat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5vw;
+    margin-bottom: 10px;
+}
+
+.stat-label {
+    flex-shrink: 0;
+}
+
+.thank-you-header {
+    font-size: 1.8em;
+    margin-top: 40px;
+    color: #444;
+}
+
+.notes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5em;
+    margin: 20px 0;
+}
+
+.note-card {
+    border-radius: 12px;
+    padding: 16px;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.note-message {
+    font-size: 1em;
+    margin-bottom: 10px;
+}
+
+.note-author {
+    font-size: 0.9em;
+    font-style: italic;
+    text-align: right;
+}
+
+@media (max-width: 768px) {
+    .home-container {
+        padding: 20px 15px;
+        margin-top: 8vw;
+    }
+
+    .home-container h1 {
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .home-container h2 {
+        font-size: 1.3rem;
+        text-align: center;
+    }
+
+    .home-container h3 {
+        font-size: 1.2rem;
+    }
+
+    .home-container p {
+        font-size: 1rem;
+        text-align: center;
+    }
+
+    .home-container ul {
+        text-align: right;
+    }
+
+    .stats-box {
+        flex-direction: column;
+        gap: 1.5rem;
+        padding: 15px;
+    }
+
+    .stat-item {
+        min-width: 100%;
+        text-align: center;
+    }
+
+    .stat-item h3,
+    .stat-item p {
+        font-size: 1.2rem;
+    }
+
+    .stat-label,
+    .stat-number {
+        font-size: 1rem;
+    }
+
+    .stat-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .progress-bar {
+        height: 4vh;
+    }
+
+    .thank-you-header {
+        font-size: 1.4rem;
+        text-align: center;
+    }
+
+    .notes-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .note-message {
+        font-size: 1rem;
+    }
+
+    .note-author {
+        font-size: 0.9rem;
+        text-align: left;
+    }
+
+    .home-container .slogan {
+        font-size: 1.1rem;
+        letter-spacing: 2px;
+        text-align: center;
+    }
+}
